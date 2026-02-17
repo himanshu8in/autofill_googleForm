@@ -3,7 +3,13 @@
  * Handles installation and messaging orchestration
  */
 
-chrome.runtime.onInstalled.addListener(() => {
+chrome.runtime.onInstalled.addListener((details) => {
+    if (details.reason === 'install') {
+        chrome.tabs.create({
+            url: chrome.runtime.getURL('welcome.html')
+        });
+    }
+    
     console.log('✅ AutoFill Pro Installed');
     
     // Initialize default theme if not set
