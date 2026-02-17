@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AutoFill Pro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header>
+    <div class="logo-area">
+      <div class="logo-icon">A</div>
+      <h1>AutoFill Pro</h1>
+    </div>
+    <button id="themeToggle" class="theme-toggle" title="Toggle Mode">
+      <span id="themeBtnIcon">🌙</span>
+    </button>
+  </header>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="personal">Personal</button>
+    <button class="tab-btn" data-tab="academic">Academic</button>
+    <button class="tab-btn" data-tab="contact">Contact</button>
+  </nav>
+
+  <main id="mainContainer" class="edit-mode-off">
+    <!-- Personal Tab -->
+    <div id="personal" class="tab-content active">
+      <p class="section-title">Identity Details</p>
+      <div class="form-group">
+        <label for="name">Full Name</label>
+        <div class="input-wrapper">
+          <input type="text" id="name" placeholder="John Doe">
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="gender">Gender</label>
+          <div class="input-wrapper">
+            <select id="gender">
+              <option value="">Select</option>
+              <option value="Male">Male</option>
+              <option value="Female">Female</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="dob">Birth Date</label>
+          <div class="input-wrapper">
+            <input type="date" id="dob">
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="roll">ID / Roll Number</label>
+        <div class="input-wrapper">
+          <input type="text" id="roll" placeholder="202X-CSC-XXX">
+        </div>
+      </div>
+    </div>
+
+    <!-- Academic Tab -->
+    <div id="academic" class="tab-content">
+      <p class="section-title">Institution Info</p>
+      <div class="form-group">
+        <label for="college">College / University</label>
+        <div class="input-wrapper">
+          <input type="text" id="college" placeholder="Harvard University">
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="course">Course</label>
+          <div class="input-wrapper">
+            <input type="text" id="course" placeholder="B.Tech">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="batch">Batch (Graduation Year)</label>
+          <div class="input-wrapper">
+            <input type="number" id="batch" placeholder="2025">
+          </div>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="stream">Stream / Branch</label>
+        <div class="input-wrapper">
+          <input type="text" id="stream" placeholder="CSE / AIML / Blockchain">
+        </div>
+      </div>
+      <p class="section-title">Performance (%)</p>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="tenth">10th</label>
+          <div class="input-wrapper">
+            <input type="number" id="tenth" placeholder="95">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="twelfth">12th</label>
+          <div class="input-wrapper">
+            <input type="number" id="twelfth" placeholder="92">
+          </div>
+        </div>
+      </div>
+      <div class="grid-2">
+        <div class="form-group">
+          <label for="graduation">Graduation</label>
+          <div class="input-wrapper">
+            <input type="number" id="graduation" placeholder="8.5">
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="hasBacklog">Any Active Backlog?</label>
+          <div class="input-wrapper">
+            <select id="hasBacklog">
+              <option value="No">No</option>
+              <option value="Yes">Yes</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="backlogs">Number of Backlogs</label>
+          <div class="input-wrapper">
+            <input type="number" id="backlogs" placeholder="0">
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Contact Tab -->
+    <div id="contact" class="tab-content">
+      <p class="section-title">Professional & Contact</p>
+      <div class="form-group">
+        <label for="position">Target Position (NA if none)</label>
+        <div class="input-wrapper">
+          <input type="text" id="position" placeholder="Software Engineer">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="email">Personal Email ID</label>
+        <div class="input-wrapper">
+          <input type="email" id="email" placeholder="john@example.com">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="collegeEmail">College/Official Email ID</label>
+        <div class="input-wrapper">
+          <input type="email" id="collegeEmail" placeholder="john.doe@university.edu">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="phone">Phone Number</label>
+        <div class="input-wrapper">
+          <input type="tel" id="phone" placeholder="+91 98765 43210">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="whatsapp">WhatsApp Number</label>
+        <div class="input-wrapper">
+          <input type="tel" id="whatsapp" placeholder="+91 98765 43210">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="address">Full Address</label>
+        <div class="input-wrapper">
+          <input type="text" id="address" placeholder="123 Street, City, State">
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="reason">Registration/Valid Reason</label>
+        <div class="input-wrapper">
+          <input type="text" id="reason" placeholder="Already registered / Not applicable">
+        </div>
+      </div>
+    </div>
+
+    <div class="actions">
+      <button id="fillFormBtn" class="btn btn-primary">
+        <span>✨</span>
+        <span>Auto-Fill Form</span>
+      </button>
+      <div class="controls-row">
+        <button id="editBtn" class="btn btn-secondary">
+          <span id="editBtnIcon">✏️</span>
+          <span id="editBtnText">Edit Profile</span>
+        </button>
+        <button id="saveBtn" class="btn btn-secondary hidden">
+          <span>💾</span>
+          <span>Save</span>
+        </button>
+      </div>
+    </div>
+  </main>
+
+  <div id="statusNotification" class="status">
+    <span id="statusIcon"></span>
+    <span id="statusMessage"></span>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+
+</html>
